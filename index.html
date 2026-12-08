@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Marain Dima și Cristi – Sportivi</title>
+  <meta name="description" content="Pagina sportivilor Alex Marain Dima și Cristi: prezentare, realizări, galerie foto și contact.">
+
+  <!-- Fonturi de pe Google Fonts (dacă nu ai internet, se folosesc fonturile de rezervă) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ MENIU FIX (sticky) ============ -->
+  <header class="meniu">
+    <a href="#acasa" class="logo">Alex &amp; Cristi</a>
+    <nav>
+      <a href="#despre">Despre noi</a>
+      <a href="#sportivi">Sportivii</a>
+      <a href="#realizari">Realizări</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section id="acasa" class="hero">
+      <div class="hero-continut">
+        <h1>Alex Marain Dima<br>și Cristi</h1>
+        <p class="slogan">Antrenament în fiecare zi. Rezultate în fiecare sezon.</p>
+        <a href="#despre" class="buton">Vezi povestea noastră</a>
+      </div>
+    </section>
+
+    <!-- ============ 2. DESPRE NOI ============ -->
+    <section id="despre" class="sectiune">
+      <div class="container ingust">
+        <h2>Despre noi</h2>
+        <!-- TEXT PROVIZORIU: înlocuiește cu povestea reală -->
+        <p>[TEXT PROVIZORIU] Alex Marain Dima și Cristi sunt doi sportivi care se antrenează împreună și se susțin la fiecare competiție. Aici găsești cine sunt, ce au câștigat și cum îi poți contacta.</p>
+        <p>[TEXT PROVIZORIU] Scrie aici câteva rânduri despre cum au început sportul, ce îi motivează și care sunt obiectivele pentru anul următor.</p>
+      </div>
+    </section>
+
+    <!-- ============ 3. SPORTIVII ============ -->
+    <section id="sportivi" class="sectiune alt">
+      <div class="container">
+        <h2>Sportivii</h2>
+        <div class="carduri">
+
+          <!-- Card Alex -->
+          <article class="card">
+            <!-- Poza: înlocuiește <div class="poza"> cu <img src="images/alex.jpg" alt="Alex Marain Dima"> -->
+            <div class="poza" role="img" aria-label="Poza lui Alex Marain Dima (provizorie)">AD</div>
+            <div class="card-text">
+              <h3>Alex Marain Dima</h3>
+              <dl>
+                <dt>Sport</dt><dd>[SPORT]</dd>
+                <dt>Vârstă</dt><dd>[VÂRSTĂ] ani</dd>
+                <dt>Echipa / clubul</dt><dd>[CLUB]</dd>
+              </dl>
+              <h4>Realizări</h4>
+              <ul>
+                <li>[Realizare 1]</li>
+                <li>[Realizare 2]</li>
+                <li>[Realizare 3]</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card Cristi -->
+          <article class="card">
+            <!-- Poza: înlocuiește <div class="poza"> cu <img src="images/cristi.jpg" alt="Cristi"> -->
+            <div class="poza" role="img" aria-label="Poza lui Cristi (provizorie)">C</div>
+            <div class="card-text">
+              <h3>Cristi</h3>
+              <dl>
+                <dt>Sport</dt><dd>[SPORT]</dd>
+                <dt>Vârstă</dt><dd>[VÂRSTĂ] ani</dd>
+                <dt>Echipa / clubul</dt><dd>[CLUB]</dd>
+              </dl>
+              <h4>Realizări</h4>
+              <ul>
+                <li>[Realizare 1]</li>
+                <li>[Realizare 2]</li>
+                <li>[Realizare 3]</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. REALIZĂRI / CRONOLOGIE ============ -->
+    <section id="realizari" class="sectiune">
+      <div class="container ingust">
+        <h2>Realizări și cronologie</h2>
+        <ol class="timeline">
+          <!-- Adaugă sau șterge elemente <li> după nevoie -->
+          <li>
+            <span class="an">[AN]</span>
+            <div>
+              <h3>[Eveniment 1]</h3>
+              <p>[Descriere scurtă: cine a participat, ce loc a obținut.]</p>
+            </div>
+          </li>
+          <li>
+            <span class="an">[AN]</span>
+            <div>
+              <h3>[Eveniment 2]</h3>
+              <p>[Descriere scurtă.]</p>
+            </div>
+          </li>
+          <li>
+            <span class="an">[AN]</span>
+            <div>
+              <h3>[Eveniment 3]</h3>
+              <p>[Descriere scurtă.]</p>
+            </div>
+          </li>
+          <li>
+            <span class="an">[AN]</span>
+            <div>
+              <h3>[Eveniment 4]</h3>
+              <p>[Descriere scurtă.]</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALERIE FOTO ============ -->
+    <section id="galerie" class="sectiune alt">
+      <div class="container">
+        <h2>Galerie foto</h2>
+        <!-- Fiecare <figure> este o poză.
+             Pentru poze reale, pune în loc: <img src="images/poza1.jpg" alt="Descriere"> -->
+        <div class="galerie">
+          <figure><div class="foto f1">Foto 1</div><figcaption>[Descriere poza 1]</figcaption></figure>
+          <figure><div class="foto f2">Foto 2</div><figcaption>[Descriere poza 2]</figcaption></figure>
+          <figure><div class="foto f3">Foto 3</div><figcaption>[Descriere poza 3]</figcaption></figure>
+          <figure><div class="foto f4">Foto 4</div><figcaption>[Descriere poza 4]</figcaption></figure>
+          <figure><div class="foto f5">Foto 5</div><figcaption>[Descriere poza 5]</figcaption></figure>
+          <figure><div class="foto f6">Foto 6</div><figcaption>[Descriere poza 6]</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACT ============ -->
+    <section id="contact" class="sectiune">
+      <div class="container ingust">
+        <h2>Contact</h2>
+        <p>Scrie-ne un mesaj și îți răspundem cât de repede putem.</p>
+
+        <!-- Formularul nu trimite date pe un server (nu avem backend).
+             Scriptul de la finalul paginii doar afișează un mesaj de confirmare. -->
+        <form id="formular" novalidate>
+          <label for="nume">Nume</label>
+          <input type="text" id="nume" name="nume" required autocomplete="name">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+
+          <label for="mesaj">Mesaj</label>
+          <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+
+          <button type="submit" class="buton">Trimite mesajul</button>
+          <p id="raspuns" class="raspuns" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 7. FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-rand">
+      <p>&copy; <span id="an-curent">2026</span> Alex Marain Dima și Cristi. Toate drepturile rezervate.</p>
+      <ul class="social">
+        <!-- Pune linkurile reale în loc de "#" -->
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ============ JAVASCRIPT (mic) ============ -->
+  <script>
+    // Pune automat anul curent în footer
+    document.getElementById('an-curent').textContent = new Date().getFullYear();
+
+    // Verifică formularul și afișează un mesaj de confirmare
+    const formular = document.getElementById('formular');
+    const raspuns = document.getElementById('raspuns');
+
+    formular.addEventListener('submit', function (e) {
+      e.preventDefault(); // oprește trimiterea reală
+
+      if (!formular.checkValidity()) {
+        raspuns.textContent = 'Completează numele, un email valid și mesajul.';
+        raspuns.className = 'raspuns eroare';
+        return;
+      }
+
+      raspuns.textContent = 'Mesaj trimis. Mulțumim, ' + formular.nume.value + '!';
+      raspuns.className = 'raspuns ok';
+      formular.reset();
+    });
+  </script>
+
+</body>
+</html>
